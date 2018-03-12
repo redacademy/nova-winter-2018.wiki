@@ -1,7 +1,3 @@
-Welcome to the nova-winter-2018 wiki!
-
-Welcome to the coyote-winter-2018 wiki!
-
 ## Simplified GIT Workflow
 
 #### Starting a New Feature
