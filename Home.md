@@ -24,7 +24,7 @@
    - Remove all lines not beginning with ```#```.
    - Add a commit message at the top of the file (no ```#``` in front).
    - Save and exit the VIM editor.
-8. ```git push origin feature-my-new-feature```
+8. ```git push origin [name]-feature-[feature-name]```
 
 #### Creating a Pull-Request
 
