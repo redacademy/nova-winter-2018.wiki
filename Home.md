@@ -4,7 +4,7 @@
 
 1. ```git checkout develop```
 2. ```git pull --rebase origin develop```
-3. ```git checkout -b feature-my-new-feature```
+3. ```git checkout -b [name]-feature-[feature-name]```
 4. Make commits...
 
 #### Finishing a New Feature
