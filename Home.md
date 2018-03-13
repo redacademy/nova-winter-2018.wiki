@@ -3,7 +3,7 @@
 #### Starting a New Feature
 
 1. ```git checkout develop```
-2. ```git pull --rebase```
+2. ```git pull --rebase origin develop```
 3. ```git checkout -b feature-my-new-feature```
 4. Make commits...
 
