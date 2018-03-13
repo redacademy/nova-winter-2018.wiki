@@ -33,7 +33,7 @@
 3. Connect the pull request with an issue.
 
 ### After pull request is approved
-1. ```Delete the branch: git branch -d [name]-feature-[feature-name]```
+1. Delete the branch: ```git branch -d [name]-feature-[feature-name]```
 
 #### Responding to a Change Request
 
