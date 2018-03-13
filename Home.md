@@ -32,6 +32,9 @@
 2. Click **Create Pull Request** and leave a short description of the feature you finished.
 3. Connect the pull request with an issue.
 
+### After pull request is approved
+1. ```Delete the branch: git branch -d [name]-feature-[feature-name]```
+
 #### Responding to a Change Request
 
 To update your pull request with changes, simply continue making commits in your feature branch. 
