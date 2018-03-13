@@ -10,7 +10,7 @@
 #### Finishing a New Feature
 
 1. ```git checkout develop```
-2. ```git pull --rebase```
+2. ```git pull --rebase origin develop```
 3. ```git checkout feature-my-new-feature```
 4. ```git rebase develop``` 
     - Solve any conflicts, then ```git rebase --continue``` until done.
