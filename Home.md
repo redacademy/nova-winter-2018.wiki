@@ -30,6 +30,7 @@
 
 1. Locate your feature branch in the **Branches** tab in your github repo.
 2. Click **Create Pull Request** and leave a short description of the feature you finished.
+3. Connect the pull request with an issue.
 
 #### Responding to a Change Request
 
