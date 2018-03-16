@@ -1,11 +1,11 @@
 ### [react-native-video](https://github.com/react-native-community/react-native-video)
-- Provides a <Video /> component
+- Provides a `<Video />` component
 - Needs a direct reference to a file - this may be tricky/impossible with YouTube
 - Provides a callback when playback finishes
 - Has nice documentation!
 
 ### [react-native-youtube](https://github.com/inProgress-team/react-native-youtube)
-- Provides a <YouTube /> component
+- Provides a `<YouTube />` component
 - Takes in the YouTube video ID
 - requires YouTube developer API Key
 - Has know limitations with Android
@@ -18,7 +18,7 @@
 - Documentation links don't work so I don't know if it has any useful features
 
 ### [react-native-vimeo](https://github.com/Myagi/react-native-vimeo)
-- Provides a <Vimeo /> component
+- Provides a `<Vimeo />` component
 - Takes in the Vimeo video ID
 - Provides an onFinish callback when playback finishes
 
