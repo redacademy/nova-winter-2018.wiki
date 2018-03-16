@@ -1,8 +1,8 @@
 ### [react-native-video](https://github.com/react-native-community/react-native-video)
 - Provides a `<Video />` component
 - Needs a direct reference to a file - this may be tricky/impossible with YouTube
-- Provides a callback when playback finishes
-- Has nice documentation!
+- Can do a callback when loading begins or ends, or buffering begins, or playback finishes
+- Seems to need to load/buffer the entire video before playing 👎
 
 ### [react-native-youtube](https://github.com/inProgress-team/react-native-youtube)
 - Provides a `<YouTube />` component
