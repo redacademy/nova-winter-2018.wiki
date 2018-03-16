@@ -1,0 +1,27 @@
+## [https://github.com/react-native-community/react-native-video](react-native-video)
+- Provides a <Video /> component
+- Needs a direct reference to a file - this may be tricky/impossible with YouTube
+- Provides a callback when playback finishes
+- Has nice documentation!
+
+## [https://github.com/inProgress-team/react-native-youtube](react-native-youtube)
+- Provides a <YouTube /> component
+- Takes in the YouTube video ID
+- requires YouTube developer API Key
+- Has know limitations with Android
+- Does not provide a callback when playback finishes
+- Provides a standalone player onto which you can chain a .then; might be possible to do something when watching is completed, but does not conform to YouTube Terms of Use. Not that if that will make it flakey.
+- example app available for testing
+
+## [https://github.com/eaceto/react-native-youtube-player](react-native-youtube-player)
+- Use by calling a YoutubePlayer function
+- Documentation links don't work so I don't know if it has any useful features
+
+## [https://github.com/Myagi/react-native-vimeo](react-native-vimeo)
+- Provides a <Vimeo /> component
+- Takes in the Vimeo video ID
+- Provides an onFinish callback when playback finishes
+
+## [https://facebook.github.io/react-native/docs/webview.html](WebView)
+- Renders web content in a native view
+- Cannot be used to access Vimeo/YT player APIs
