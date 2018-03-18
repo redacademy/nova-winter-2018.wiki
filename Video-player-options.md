@@ -6,10 +6,13 @@
 
 ### [react-native-video-controls](https://github.com/itsnubix/react-native-video-controls)
 - Provides a `<VideoPlayer />` component that add a GUI on top of react-native-video
+- Provides an `onEnd` callback
+- 👎 Has no documentation on styling, so God know how to make it looks nice
 
 ### [react-native-video-player](https://github.com/cornedor/react-native-video-player)
 - Provides a `<VideoPlayer />` component that add a GUI on top of react-native-video
 - Works with Vimeo
+- 👎 No callback for when playback finishes
 
 ## [react-native-youtube](https://github.com/inProgress-team/react-native-youtube)
 - Provides a `<YouTube />` component
