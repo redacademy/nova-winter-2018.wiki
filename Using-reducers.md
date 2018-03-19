@@ -1,11 +1,7 @@
-
-
-import { getUser } from "../../redux/modules/userReducer";
+`import { getUser } from "../../redux/modules/userReducer";
 import { getCompany } from "../../redux/modules/companyReducer";
 import { getCompanyProjects } from "../../redux/modules/companyReducer";
-import { getCompanyQuestions } from "../../redux/modules/companyReducer";
-
-
+import { getCompanyQuestions } from "../../redux/modules/companyReducer";`
 
 ### Examples of dispatches to fetch Firebase server data ###
 
