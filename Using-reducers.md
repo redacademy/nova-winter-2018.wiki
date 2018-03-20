@@ -9,6 +9,8 @@
 ### Examples of dispatches to fetch Firebase server data ###
 
 
+
+
 componentDidMount() {
 
     this.props.dispatch(getUser("WJTvKQHAwP9frwE46woO"));
@@ -17,9 +19,10 @@ componentDidMount() {
 
     this.props.dispatch(getCompanyProjects("IxTyhQSllwOPTG0u3qCF", "project1"));
 
-    this.props.dispatch(
-      getCompanyQuestions("IxTyhQSllwOPTG0u3qCF", "project1", "question1")
-   );
+
+  componentDidMount() {
+    this.props.dispatch(getCompanyQuestions("adobe", "photoshop"));
+  }
    }
 
 ### Fetch functions ###
